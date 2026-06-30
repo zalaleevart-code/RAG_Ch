@@ -1,0 +1,54 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Кеш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Файлы ОС
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Отчеты тестов
+test_report.json
+
+# Бэкапы
+*.bak
+*.backup
+*.old
+
+# Файлы среды
+.env
+.env.local
+
+# Дистрибутивы Python
+*.egg-info/
+dist/
+build/
+*.whl
+
+# (Опционально) Если PDF очень большой
+# data/*.pdf
+
+# ВАЖНО: НЕ ИСКЛЮЧАТЬ ЭТО (нужно для работы)
+!output/
+!output/chunks.json
+!output/faiss_index/
